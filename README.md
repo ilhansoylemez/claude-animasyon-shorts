@@ -44,3 +44,6 @@ RTX 5060 ekran kartlı dizüstünde 60 saniyelik görüntü yaklaşık bir dakik
 
 ## Lisans
 MIT
+
+## Ek: gerçekçi 3D
+Blender ile yapılan 32 saniyelik "Damar" videosunun kodu: [`gercekci-3d/`](gercekci-3d/README.md)
