@@ -1,0 +1,14 @@
+{
+  "name": "claude-animasyon-shorts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "video": "node ciz.mjs video cikti/goruntu.mp4 3"
+  },
+  "dependencies": {
+    "puppeteer-core": "^26.3.0",
+    "three": "^0.188.0"
+  }
+}

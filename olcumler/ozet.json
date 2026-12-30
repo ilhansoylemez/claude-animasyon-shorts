@@ -1,0 +1,31 @@
+{
+ "aciklama": "20 dikey videonun ortanca değerleri ve bizim videomuz. Aynı araçla (araclar/olc.py) ölçüldü.",
+ "ornek_20_video": {
+  "sure": 61.235,
+  "kesme": 5.5,
+  "tek_karede_sabit": 0.74,
+  "on_karede_sabit": 0.0,
+  "parlaklik": 0.433,
+  "kontrast": 0.202,
+  "en_koyu_p2": 0.062,
+  "doygunluk": 0.448,
+  "video": 20,
+  "toplam_kare": 36258,
+  "toplam_dk": 20.1,
+  "en_fazla_bir_kesme": 9
+ },
+ "bizim_video": {
+  "sure": 60.4,
+  "kesme": 15.0,
+  "tek_karede_sabit": 0.78,
+  "on_karede_sabit": 0.011,
+  "parlaklik": 0.538,
+  "kontrast": 0.183,
+  "en_koyu_p2": 0.145,
+  "doygunluk": 0.473,
+  "video": 1,
+  "toplam_kare": 1812,
+  "toplam_dk": 1.0,
+  "en_fazla_bir_kesme": 0
+ }
+}
