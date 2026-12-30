@@ -30,6 +30,21 @@ description: Türkçe dikey animasyon Shorts yapar - iki boyutlu çizgi karakter
 - Tek kare farkına güvenme. 20 örnekte bu ölçü kameraya zamanın %74'ünde "duruyor" dedi; 10 karelik aralıkla bakınca duran an çıkmadı. İki ölçüyü birlikte oku.
 - Örnekler yalnız ölçüm içindir. Başkasının karakterini, senaryosunu, çekimini kopyalama; görüntüsünü yayımlama.
 
+- Bitince farkı da ölç: `python araclar/fark.py ORNEKLER bizim.mp4 sonuc.json` (kesme ve kamera `olc.py`'de).
+
+### Yamuk Kule'nin örneklerden farkı (sonraki sürümün listesi)
+| Başlık | 20 örnek (ortanca) | Yamuk Kule |
+|---|---|---|
+| Koyu çizgili kenar | %55 | %43 |
+| En koyu yer (0-1) | 0,034 | 0,121 |
+| İnce doku | 1,13 | 0,60 |
+| Bulanık alan | %21 | %30 |
+| Koyu yerlerin maviliği | 0,016 (neredeyse nötr) | 0,200 (çok mavi) |
+| Sert kesme | 5,5 | 15 |
+| On kare arayla duran an | %0 | %1,1 |
+
+**Düzeltme:** Aşağıdaki "gölge mavi" değeri bizim tercihimiz; ölçümde örneklerin gölgesi neredeyse nötr çıktı. Örneklere yaklaşmak için maviyi azalt, koyuları derinleştir.
+
 ## Görünüm değerleri
 | Şey | Değer |
 |---|---|

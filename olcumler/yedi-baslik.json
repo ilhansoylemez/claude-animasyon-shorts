@@ -1,0 +1,46 @@
+{
+ "cizgili_kenar": {
+  "ornek": 0.55,
+  "bizim": 0.43
+ },
+ "cizgi_alan": {
+  "ornek": 0.037,
+  "bizim": 0.024
+ },
+ "renk_gucu": {
+  "ornek": 0.208,
+  "bizim": 0.332
+ },
+ "doygunluk": {
+  "ornek": 0.412,
+  "bizim": 0.499
+ },
+ "en_koyu": {
+  "ornek": 0.034,
+  "bizim": 0.121
+ },
+ "parlaklik": {
+  "ornek": 0.465,
+  "bizim": 0.551
+ },
+ "kontrast": {
+  "ornek": 0.218,
+  "bizim": 0.19
+ },
+ "doku": {
+  "ornek": 1.133,
+  "bizim": 0.601
+ },
+ "bulanik_blok": {
+  "ornek": 0.21,
+  "bizim": 0.298
+ },
+ "golge_mavi": {
+  "ornek": 0.016,
+  "bizim": 0.2
+ },
+ "aydinlik_sicak": {
+  "ornek": 0.061,
+  "bizim": 0.185
+ }
+}
